@@ -141,6 +141,7 @@ export const events: HBFITEvent[] = [
     beneficiary: 'Whiskey Valor Foundation',
     category: 'Charity',
     runsignupUrl: 'https://runsignup.com/Race/VA/Fredericksburg/WhiskeyValorFoundationWarriorWorkoutSeries',
+    past: true,
   },
   {
     title: 'Ruck Progression: August — 12 Miles Overnight',
@@ -153,6 +154,7 @@ export const events: HBFITEvent[] = [
     entry: 'Free',
     category: 'Ruck Progression',
     runsignupUrl: 'https://runsignup.com/Race/VA/Fredericksburg/MonthlyRuckProgression',
+    past: true,
   },
   {
     title: 'Warrior Workout — September',
@@ -166,6 +168,7 @@ export const events: HBFITEvent[] = [
     beneficiary: 'Whiskey Valor Foundation',
     category: 'Charity',
     runsignupUrl: 'https://runsignup.com/Race/VA/Fredericksburg/WhiskeyValorFoundationWarriorWorkoutSeries',
+    past: true,
   },
   {
     title: 'Ruck with Pups — Fall Fur Festival',
@@ -178,6 +181,7 @@ export const events: HBFITEvent[] = [
     beneficiary: 'The Guidon Foundation',
     category: 'Charity',
     runsignupUrl: 'https://runsignup.com/Race/VA/Fredericksburg/RuckWithPups',
+    past: true,
   },
   {
     title: 'Ruck Progression: October — 15 Miles',
@@ -190,6 +194,7 @@ export const events: HBFITEvent[] = [
     entry: 'Free',
     category: 'Ruck Progression',
     runsignupUrl: 'https://runsignup.com/Race/VA/Fredericksburg/MonthlyRuckProgression',
+    past: true,
   },
   {
     title: 'GUIDON22',
@@ -201,6 +206,7 @@ export const events: HBFITEvent[] = [
     entry: '$22',
     beneficiary: "Hero's Bridge",
     category: 'Charity',
+    past: true,
   },
 ]
 

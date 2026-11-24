@@ -10,10 +10,7 @@ export default function PrivacyPage() {
   return (
     <main className="bg-black text-white min-h-screen font-montserrat pt-16">
 
-      {/* DRAFT Banner */}
-      <div className="bg-amber-400 text-black text-center py-3 px-4 font-bold text-sm tracking-widest uppercase">
-        ⚠ DRAFT — NOT YET IN EFFECT — FOR REVIEW PURPOSES ONLY ⚠
-      </div>
+
 
       <div className="max-w-3xl mx-auto px-4 py-12 leading-relaxed">
 
@@ -22,8 +19,8 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-xs text-zinc-500 mb-2">
-          <strong className="text-zinc-400">Effective Date:</strong> TBD &nbsp;·&nbsp;
-          <strong className="text-zinc-400">Last Updated:</strong> DRAFT
+          <strong className="text-zinc-400">Effective Date:</strong> November 24, 2026 &nbsp;·&nbsp;
+          <strong className="text-zinc-400">Last Updated:</strong> November 24, 2026
         </p>
         <p className="text-xs text-zinc-500 mb-10">
           Honor Bound FIT LLC &nbsp;·&nbsp; 45 Centreport Parkway Suite 137, Fredericksburg, VA 22406
@@ -32,7 +29,7 @@ export default function PrivacyPage() {
             rich@honorboundfit.com
           </a>
           <br />
-          <span className="text-amber-400 font-semibold">DRAFT — Review by a qualified Virginia attorney recommended before use.</span>
+
         </p>
 
         <p className="text-zinc-300 mb-10">
@@ -520,10 +517,7 @@ export default function PrivacyPage() {
           </div>
         </section>
 
-        {/* Draft footer */}
-        <div className="bg-amber-400 text-black text-center py-3 px-4 font-bold text-sm tracking-widest uppercase rounded-lg mb-8">
-          ⚠ DRAFT — NOT LEGALLY EFFECTIVE — ATTORNEY REVIEW REQUIRED BEFORE USE ⚠
-        </div>
+
 
         {/* Back to top */}
         <div className="text-center mt-8 pb-8">

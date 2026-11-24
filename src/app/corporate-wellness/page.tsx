@@ -81,14 +81,7 @@ export default function CorporateWellnessPage() {
             >
               Get Started <ChevronRight className="w-4 h-4" />
             </Link>
-            <Link
-              href="/corporate-wellness-brochure.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-montserrat uppercase tracking-widest text-sm border border-zinc-500 text-zinc-300 px-10 py-4 inline-flex items-center gap-2 hover:border-white hover:text-white transition-colors duration-200"
-            >
-              Download Brochure
-            </Link>
+
           </div>
         </div>
       </section>
